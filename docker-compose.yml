@@ -1,0 +1,11 @@
+services:
+  arcane-docs-mcp:
+    build: .
+    image: arcane-docs-mcp:latest
+    container_name: arcane-docs-mcp
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    environment:
+      # Defina no arquivo .env (veja .env.example). Sem token o /mcp fica aberto.
+      MCP_AUTH_TOKEN: ${MCP_AUTH_TOKEN:-}

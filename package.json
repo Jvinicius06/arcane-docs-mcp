@@ -1,0 +1,20 @@
+{
+  "name": "arcane-docs-mcp",
+  "version": "1.0.0",
+  "description": "MCP server local para consultar a documentação do ArcaneMP (docs.arcane.mp)",
+  "type": "module",
+  "main": "server.mjs",
+  "scripts": {
+    "sync": "node sync.mjs",
+    "start": "node server.mjs",
+    "start:http": "node server.mjs --http"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.20.0",
+    "cheerio": "^1.0.0",
+    "minisearch": "^7.1.0",
+    "turndown": "^7.2.0",
+    "turndown-plugin-gfm": "^1.0.2",
+    "zod": "^3.25.0"
+  }
+}
